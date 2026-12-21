@@ -1,0 +1,13 @@
+train: /root/yolov13/datasets/COU/images/train
+val: /root/yolov13/datasets/COU/images/val
+test: /root/yolov13/datasets/COU/images/test
+
+nc: 24
+names: ['Unknown Instance', 'Scissors', 'Plastic Cup', 'Metal Rod', 'Fork', 'Bottle', 'Soda Can', 'Case', 'Plastic Bag', 'Cup', 'Goggles', 'Flipper', 'LoCo', 'Aqua', 'Pipe', 'Snorkel', 'Spoon', 'Lure', 'Screwdriver', 'Car', 'Tripod', 'ROV', 'Knife', 'Dive Weight']
+
+# roboflow:
+#   workspace: yolo-ccdgk
+#   project: test_3-qm1g6
+#   version: 1
+#   license: CC BY 4.0
+#   url: https://universe.roboflow.com/yolo-ccdgk/test_3-qm1g6/dataset/1
